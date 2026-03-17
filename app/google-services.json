@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545673894938",
+    "project_id": "mypasswordmanagement",
+    "storage_bucket": "mypasswordmanagement.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545673894938:android:3d35659da74be4b5ed85a3",
+        "android_client_info": {
+          "package_name": "com.example.password_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvF-dd2KDnqD7Gdo0wdKfwfsmFWWltE2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

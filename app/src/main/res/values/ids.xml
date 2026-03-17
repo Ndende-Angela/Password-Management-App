@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="itemAndroid" type="id" />
+    <item name="btnSavePassword" type="id" />
+    <item name="btnBack" type="id" />
+    <item name="etNewSite" type="id" />
+    <item name="etNewPass" type="id" />
+    <item name="btnGetStarted" type="id" />
+    <item name="btnDetails" type="id" />
+    <item name="btnEdit" type="id" />
+    <item name="btnDelete" type="id" />
+</resources>

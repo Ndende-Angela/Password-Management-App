@@ -1,0 +1,33 @@
+<resources>
+    <color name="login_purple_bg">#7E78D2</color>
+    <color name="login_button_purple">#9B94FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_text">#8E8E8E</color>
+    <color name="welcome_gradient_start">#6A11CB</color>
+    <color name="welcome_gradient_end">#2575FC</color>
+    
+    <!-- Dark Mode Colors -->
+    <color name="vault_bg">#0B131E</color>
+    <color name="vault_card">#16212E</color>
+    <color name="vault_accent">#4FACFE</color>
+    <color name="text_secondary">#88FFFFFF</color>
+    <color name="search_bar_bg">#1F2937</color>
+    
+    <!-- Colorful Light Mode Colors -->
+    <color name="light_bg_start">#EEF2FF</color> <!-- Soft Indigo -->
+    <color name="light_bg_end">#FDFCFE</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_primary">#4F46E5</color> <!-- Rich Indigo -->
+    <color name="light_secondary">#475569</color> <!-- Slate -->
+    <color name="light_accent">#0EA5E9</color> <!-- Sky Blue -->
+    <color name="light_text_primary">#1E1B4B</color> <!-- Dark Navy -->
+    
+    <!-- Category Colors (Vibrant) -->
+    <color name="cat_banking">#F59E0B</color>
+    <color name="cat_social">#10B981</color>
+    <color name="cat_web">#8B5CF6</color>
+    <color name="cat_credit">#EF4444</color>
+    <color name="cat_email">#3B82F6</color>
+    <color name="cat_other">#6366F1</color>
+</resources>

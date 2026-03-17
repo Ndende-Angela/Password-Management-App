@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">DeepLock</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="username_or_email">Username or Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">LOGIN</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="content_desc_illustration">Login Illustration</string>
+    
+    <!-- Old strings kept for compatibility -->
+    <string name="my_passwords">My Passwords</string>
+    <string name="_1_google">1. Google: *********</string>
+    <string name="add_new">+ Add New</string>
+    <string name="_2_facebook">2. Facebook: *********</string>
+    <string name="unlock_vault">UNLOCK VAULT</string>
+    <string name="master_password">Master Password</string>
+    <string name="secure_vault">Secure Vault</string>
+    <string name="username">Username</string>
+    <string name="use_phone_credentials">USE PHONE CREDENTIALS</string>
+    <string name="welcome">Welcome</string>
+    <string name="password">PASSWORD</string>
+    <string name="remember_me">Remember me</string>
+    <string name="log_in">Log In</string>
+    <string name="text">text</string>
+    <string name="android_account">Android Account</string>
+    <string name="android_gmail_com">android@gmail.com</string>
+    <string name="vault">Vault</string>
+    <string name="login">Login</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome_to_deeplock_your_own_password_manager">Welcome To DeepLock Your Own Password Manager</string>
+</resources>

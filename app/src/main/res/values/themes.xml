@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Application Theme - Unified to Dark Mode -->
+    <style name="Theme.DeepLock" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/login_purple_bg</item>
+        <item name="colorPrimaryVariant">@color/login_button_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/vault_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Dark Mode Attributes (Forced) -->
+        <item name="customBackground">@drawable/vault_gradient_bg</item>
+        <item name="cardBgColor">#1AFFFFFF</item>
+        <item name="primaryTextColor">@color/white</item>
+        <item name="secondaryTextColor">#B3FFFFFF</item>
+        <item name="cardTextColor">@color/white</item>
+        <item name="highlightColor">@color/vault_accent</item>
+        <item name="inputBgColor">#1AFFFFFF</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <!-- Specific theme for Welcome/Login branding -->
+    <style name="Theme.DeepLock.Branding" parent="Theme.DeepLock">
+        <item name="customBackground">@color/login_purple_bg</item>
+    </style>
+
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="customBackground" format="reference|color" />
+    <attr name="cardBgColor" format="color" />
+    <attr name="primaryTextColor" format="color" />
+    <attr name="secondaryTextColor" format="color" />
+    <attr name="cardTextColor" format="color" />
+    <attr name="highlightColor" format="color" />
+    <attr name="inputBgColor" format="color" />
+</resources>

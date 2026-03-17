@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/login_purple_bg"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginHorizontal="30dp"
+            android:layout_marginVertical="32dp"
+            android:background="@drawable/login_card_bg"
+            android:elevation="10dp"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Create Account"
+                android:textColor="@color/login_purple_bg"
+                android:textSize="28sp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="24dp" />
+
+            <EditText
+                android:id="@+id/etRegEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/pill_background"
+                android:backgroundTint="#1A000000"
+                android:drawableStart="@android:drawable/ic_dialog_email"
+                android:drawablePadding="12dp"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:paddingStart="20dp"
+                android:textColor="@color/login_purple_bg"
+                android:textColorHint="#808080"
+                android:layout_marginBottom="12dp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+                <EditText
+                    android:id="@+id/etRegPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/pill_background"
+                    android:backgroundTint="#1A000000"
+                    android:drawableStart="@android:drawable/ic_lock_idle_lock"
+                    android:drawablePadding="12dp"
+                    android:hint="Password"
+                    android:inputType="textPassword"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="48dp"
+                    android:textColor="@color/login_purple_bg"
+                    android:textColorHint="#808080" />
+                <ImageView
+                    android:id="@+id/ivShowRegPass"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    android:src="@android:drawable/ic_menu_view"
+                    app:tint="@color/login_purple_bg"
+                    android:alpha="0.6" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+                <EditText
+                    android:id="@+id/etRegConfirmPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/pill_background"
+                    android:backgroundTint="#1A000000"
+                    android:drawableStart="@android:drawable/ic_lock_idle_lock"
+                    android:drawablePadding="12dp"
+                    android:hint="Confirm Password"
+                    android:inputType="textPassword"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="48dp"
+                    android:textColor="@color/login_purple_bg"
+                    android:textColorHint="#808080" />
+                <ImageView
+                    android:id="@+id/ivShowRegConfirmPass"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    android:src="@android:drawable/ic_menu_view"
+                    app:tint="@color/login_purple_bg"
+                    android:alpha="0.6" />
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Security Questions"
+                android:textColor="@color/login_purple_bg"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/etFavSurname"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/pill_background"
+                android:backgroundTint="#1A000000"
+                android:hint="Favorite surname"
+                android:paddingStart="20dp"
+                android:textColor="@color/login_purple_bg"
+                android:textColorHint="#808080"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etPetName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/pill_background"
+                android:backgroundTint="#1A000000"
+                android:hint="Name of first pet"
+                android:paddingStart="20dp"
+                android:textColor="@color/login_purple_bg"
+                android:textColorHint="#808080"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etFavDesert"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/pill_background"
+                android:backgroundTint="#1A000000"
+                android:hint="Favorite desert"
+                android:paddingStart="20dp"
+                android:textColor="@color/login_purple_bg"
+                android:textColorHint="#808080"
+                android:layout_marginBottom="24dp" />
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:backgroundTint="@color/login_button_purple"
+                android:text="SIGN UP"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:cornerRadius="30dp" />
+
+            <TextView
+                android:id="@+id/tvBackToLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:text="Already have an account? Login"
+                android:textColor="#808080"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>
